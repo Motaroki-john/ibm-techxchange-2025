@@ -1,0 +1,10 @@
+﻿# LangChain Practice Lab Requirements
+langchain>=0.0.350
+langchain-community>=0.0.10
+langchain-core>=0.1.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+jupyter>=1.0.0
+ipykernel>=6.0.0
+python-dotenv>=1.0.0
+joblib>=1.2.0
